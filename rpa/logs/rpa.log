@@ -501,3 +501,9 @@
 2026-12-05 20:04:14,866 INFO regiao=santo-amaro mm_3h=3.4 risco=baixo
 2026-12-05 20:04:14,974 INFO regiao=tatuape mm_3h=3.8 risco=baixo
 2026-12-05 20:04:14,975 INFO fim ok=5 falhas=0
+2026-12-06 02:09:53,593 INFO regiao=se mm_3h=4.0 risco=baixo
+2026-12-06 02:09:53,633 INFO regiao=pinheiros mm_3h=4.1 risco=baixo
+2026-12-06 02:09:53,702 INFO regiao=mooca mm_3h=4.0 risco=baixo
+2026-12-06 02:09:53,774 INFO regiao=santo-amaro mm_3h=3.4 risco=baixo
+2026-12-06 02:09:53,846 INFO regiao=tatuape mm_3h=3.8 risco=baixo
+2026-12-06 02:09:53,846 INFO fim ok=5 falhas=0
