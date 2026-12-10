@@ -555,3 +555,13 @@
 2026-12-09 20:15:03,945 INFO regiao=santo-amaro mm_3h=9.1 risco=medio
 2026-12-09 20:15:04,011 INFO regiao=tatuape mm_3h=4.1 risco=baixo
 2026-12-09 20:15:04,011 INFO fim ok=5 falhas=0
+2026-12-10 09:16:11,595 INFO regiao=se mm_3h=1.0 risco=baixo
+2026-12-10 09:16:11,731 INFO regiao=pinheiros mm_3h=1.4 risco=baixo
+2026-12-10 09:16:11,866 INFO regiao=mooca mm_3h=1.0 risco=baixo
+2026-12-10 09:16:26,936 WARNING regiao=santo-amaro tentativa=1 erro=ReadTimeout
+2026-12-10 09:16:43,991 WARNING regiao=santo-amaro tentativa=2 erro=ReadTimeout
+2026-12-10 09:17:03,045 WARNING regiao=santo-amaro tentativa=3 erro=ReadTimeout
+2026-12-10 09:17:03,045 ERROR regiao=santo-amaro falhou: falhou depois de 3 tentativas
+2026-12-10 09:17:18,153 WARNING regiao=tatuape tentativa=1 erro=ReadTimeout
+2026-12-10 09:17:20,283 INFO regiao=tatuape mm_3h=1.5 risco=baixo
+2026-12-10 09:17:20,284 INFO fim ok=4 falhas=1
