@@ -601,3 +601,10 @@
 2026-12-14 13:09:16,642 INFO regiao=santo-amaro mm_3h=0.3 risco=baixo
 2026-12-14 13:09:16,811 INFO regiao=tatuape mm_3h=0.8 risco=baixo
 2026-12-14 13:09:16,811 INFO fim ok=5 falhas=0
+2026-12-15 11:53:53,007 WARNING regiao=se tentativa=1 erro=ReadTimeout
+2026-12-15 11:53:55,234 INFO regiao=se mm_3h=8.1 risco=medio
+2026-12-15 11:53:55,433 INFO regiao=pinheiros mm_3h=8.6 risco=medio
+2026-12-15 11:53:55,678 INFO regiao=mooca mm_3h=8.1 risco=medio
+2026-12-15 11:53:55,887 INFO regiao=santo-amaro mm_3h=8.4 risco=medio
+2026-12-15 11:53:56,081 INFO regiao=tatuape mm_3h=8.6 risco=medio
+2026-12-15 11:53:56,082 INFO fim ok=5 falhas=0
