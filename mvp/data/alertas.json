@@ -1,35 +1,35 @@
 {
-  "atualizado_em": "2026-12-15T11:53:56.081851+00:00",
+  "atualizado_em": "2026-12-16T05:42:43.106676+00:00",
   "alertas": [
     {
       "id": "se",
       "regiao": "Sé",
-      "mm_3h": 8.1,
-      "risco": "medio"
+      "mm_3h": 15.4,
+      "risco": "alto"
     },
     {
       "id": "pinheiros",
       "regiao": "Pinheiros",
-      "mm_3h": 8.6,
+      "mm_3h": 14.0,
       "risco": "medio"
     },
     {
       "id": "mooca",
       "regiao": "Mooca",
-      "mm_3h": 8.1,
-      "risco": "medio"
+      "mm_3h": 15.4,
+      "risco": "alto"
     },
     {
       "id": "santo-amaro",
       "regiao": "Santo Amaro",
-      "mm_3h": 8.4,
-      "risco": "medio"
+      "mm_3h": 19.3,
+      "risco": "alto"
     },
     {
       "id": "tatuape",
       "regiao": "Tatuapé",
-      "mm_3h": 8.6,
-      "risco": "medio"
+      "mm_3h": 23.7,
+      "risco": "alto"
     }
   ]
 }
