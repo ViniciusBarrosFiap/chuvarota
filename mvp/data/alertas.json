@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-30T13:52:11.556134+00:00",
+  "atualizado_em": "2026-12-30T23:54:36.761292+00:00",
   "alertas": [
     {
       "id": "se",
       "regiao": "Sé",
-      "mm_3h": 0.1,
+      "mm_3h": 0.0,
       "risco": "baixo"
     },
     {
@@ -16,19 +16,19 @@
     {
       "id": "mooca",
       "regiao": "Mooca",
-      "mm_3h": 0.1,
+      "mm_3h": 0.0,
       "risco": "baixo"
     },
     {
       "id": "santo-amaro",
       "regiao": "Santo Amaro",
-      "mm_3h": 0.0,
+      "mm_3h": 0.1,
       "risco": "baixo"
     },
     {
       "id": "tatuape",
       "regiao": "Tatuapé",
-      "mm_3h": 0.1,
+      "mm_3h": 0.0,
       "risco": "baixo"
     }
   ]
