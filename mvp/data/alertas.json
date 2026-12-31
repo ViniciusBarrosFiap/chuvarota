@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T14:04:26.568010+00:00",
+  "atualizado_em": "2026-12-31T21:15:11.347223+00:00",
   "alertas": [
     {
       "id": "se",
@@ -10,7 +10,7 @@
     {
       "id": "pinheiros",
       "regiao": "Pinheiros",
-      "mm_3h": 1.0,
+      "mm_3h": 2.3,
       "risco": "baixo"
     },
     {
@@ -28,7 +28,7 @@
     {
       "id": "tatuape",
       "regiao": "Tatuapé",
-      "mm_3h": 0.8,
+      "mm_3h": 1.2,
       "risco": "baixo"
     }
   ]
