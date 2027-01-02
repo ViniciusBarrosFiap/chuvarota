@@ -944,3 +944,9 @@
 2027-01-01 21:37:25,262 INFO regiao=santo-amaro mm_3h=3.1 risco=baixo
 2027-01-01 21:37:25,473 INFO regiao=tatuape mm_3h=6.0 risco=medio
 2027-01-01 21:37:25,478 INFO fim ok=5 falhas=0
+2027-01-02 05:25:15,310 INFO regiao=se mm_3h=0.6 risco=baixo
+2027-01-02 05:25:15,382 INFO regiao=pinheiros mm_3h=1.7 risco=baixo
+2027-01-02 05:25:15,448 INFO regiao=mooca mm_3h=0.6 risco=baixo
+2027-01-02 05:25:15,517 INFO regiao=santo-amaro mm_3h=1.4 risco=baixo
+2027-01-02 05:25:15,586 INFO regiao=tatuape mm_3h=0.9 risco=baixo
+2027-01-02 05:25:15,586 INFO fim ok=5 falhas=0
